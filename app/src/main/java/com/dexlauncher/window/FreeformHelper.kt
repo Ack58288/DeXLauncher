@@ -1,5 +1,6 @@
 package com.dexlauncher.window
 
+import android.annotation.SuppressLint
 import android.app.ActivityOptions
 import android.content.Context
 import android.content.Intent
@@ -68,6 +69,7 @@ object FreeformHelper {
         }
     }
 
+    @SuppressLint("BlockedPrivateApi")
     private fun setWindowingMode(options: ActivityOptions, mode: Int): Boolean {
         return try {
             val method = ActivityOptions::class.java.getDeclaredMethod(

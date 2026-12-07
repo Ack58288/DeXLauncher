@@ -117,11 +117,11 @@ fun AppGrid(
             LaunchedEffect(Unit) {
                 visible = true
             }
-            val alpha by animateFloatAsState(
+            val itemAlpha by animateFloatAsState(
                 targetValue = if (visible) 1f else 0f,
                 label = "gridItemAlpha",
             )
-            Box(Modifier.graphicsLayer { this.alpha = alpha }) {
+            Box(Modifier.graphicsLayer { alpha = itemAlpha }) {
                 AppIcon(
                     app = app,
                     labelColor = labelColor,

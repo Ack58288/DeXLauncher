@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 显示器屏幕 -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M33,39h42a5,5 0 0 1 5,5v20a5,5 0 0 1 -5,5h-42a5,5 0 0 1 -5,-5v-20a5,5 0 0 1 5,-5z" />
+    <!-- 屏幕高光 -->
+    <path
+        android:fillColor="#B3E5FC"
+        android:pathData="M33,39h42v6h-42z" />
+    <!-- 底座 -->
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M50,73h8v4h-8z" />
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M43,77h22v2h-22z" />
+</vector>

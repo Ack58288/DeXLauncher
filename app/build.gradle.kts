@@ -51,5 +51,6 @@ dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.2")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.2")
+    implementation("org.lsposed.hiddenapibypass:hiddenapibypass:4.3")
     debugImplementation("androidx.compose.ui:ui-tooling")
 }

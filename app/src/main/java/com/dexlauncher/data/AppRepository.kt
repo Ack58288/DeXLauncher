@@ -34,6 +34,7 @@ class AppRepository(private val context: Context) {
                     null
                 }
             }
+            .distinctBy { it.packageName }
             .sortedBy { it.label.lowercase() }
     }
 }

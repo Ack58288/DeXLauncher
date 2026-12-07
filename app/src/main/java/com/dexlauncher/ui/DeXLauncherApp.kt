@@ -236,7 +236,7 @@ private fun DesktopIcons(
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        items(apps, key = { it.packageName }) { app ->
+        items(apps, key = { it.componentName.flattenToString() }) { app ->
             AppIcon(
                 app = app,
                 onLaunch = { onLaunch(app) },

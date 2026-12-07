@@ -112,7 +112,7 @@ fun AppGrid(
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        itemsIndexed(apps, key = { _, app -> app.packageName }) { index, app ->
+        itemsIndexed(apps, key = { _, app -> app.componentName.flattenToString() }) { index, app ->
             var visible by remember { mutableStateOf(false) }
             LaunchedEffect(Unit) {
                 visible = true
